@@ -1,0 +1,6 @@
+body{font-family:Verdana,sans-serif;max-width:760px;margin:auto;padding:16px;background:#f3f8f4;color:#173326}
+h1{color:#1d6b45}
+nav a{margin-right:16px;color:#1d6b45}
+form{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid #cfe0d5}
+input,button{font:inherit;padding:8px;border:1px solid #9bb8a7;border-radius:4px}
+button{background:#1d6b45;color:#fff;cursor:pointer}
